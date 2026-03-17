@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Card Website</title>
+
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color:white;
+    text-align:center;
+}
+
+h1{
+    padding:20px;
+    color:gold;
+    border-bottom:2px solid gold;
+}
+
+.container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    padding:40px 20px;
+}
+
+.card{
+    width:250px;
+    padding:20px;
+    background: rgba(255,255,255,0.08);
+    border-radius:15px;
+    backdrop-filter: blur(10px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.05);
+}
+
+.card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid gold;
+    margin-bottom:15px;
+}
+
+.card h2{
+    color:gold;
+    margin-bottom:10px;
+}
+
+.intro{
+    font-size:14px;
+    line-height:1.6;
+}
+
+.central{
+    max-width:600px;
+    margin:20px auto;
+    padding:20px;
+    border:2px solid gold;
+    border-radius:10px;
+}
+
+video{
+    width:90%;
+    max-width:400px;
+    border-radius:10px;
+    margin-top:20px;
+}
+
+.footer a{
+    color:red;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.footer a:hover{
+    text-decoration:underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Profile Cards</h1>
+
+<div class="container">
+
+    <div class="card">
+        <img src="img/nilu1.jpg" alt="Niloy profile">
+        <h2>Niloy</h2>
+        <p class="intro">
+            Age: 17<br>
+            Work: Student<br>
+            Ability: can copy every thing without thinks who`s made it
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="img/gay1.jpg" alt="Nahu profile">
+        <h2>Nahu</h2>
+        <p class="intro">
+            Age: 19<br>
+            Work: Student<br>
+            Ability: can create style own  thinks
+        </p>
+    </div>
+
+    <div class="card">
+        <img src="img/gay 4.jpg" alt="Nilu profile">
+        <h2>Nahu Akter Nilu</h2>
+        <p class="intro">
+            Age: Teen<br>
+            Work: Student<br>
+            Ability: can pysical relation boy and boy
+        </p>
+    </div>
+
+</div>
+
+<div class="central">
+   When they met, they decided to marry.<br> They contacted each other by phone and started a relationship.
+</div>
+
+<h3 style="color:gold;">Latest Video</h3>
+
+<video controls loop muted>
+    <source src="img/video.mp4" type="video/mp4">
+    Your browser does not support video.
+</video>
+
+<p class="footer">
+    <a href="mailto:emona4763@gmail.com">Contact for more info</a>
+</p>
+
+</body>
+</html>
